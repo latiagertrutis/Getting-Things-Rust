@@ -4,4 +4,4 @@ Getting Things Rust (or GTR) intends to implement [GTD](https://en.wikipedia.org
 
 The intention is to make this system mainly focused on the desktop workflow, but also synchronized on any device, including smartphones. The core idea is to avoid forgetting things and getting them done.
 
-<img width="958" height="1280" alt="image" src="https://github.com/user-attachments/assets/91528fe9-86c5-4e77-a925-f243e3c72999" />
+<img width="1234" height="846" alt="gtd" src="https://github.com/user-attachments/assets/2c6c2393-506f-4726-a3d3-d6e965e73e9f" />
